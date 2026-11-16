@@ -9,6 +9,13 @@ Formato de cada entrada: `## YYYY-MM-DD — título curto`, seguido de 1-3 linha
 
 ---
 
+## 2026-11-16 — Auditoria de consistência (nada a corrigir)
+
+Nav, sitemap (5 URLs), cards vs `blog/*.html` (2/2), contador (`2`), rodapé (2026 em todas as
+páginas) e links/imagens internos: tudo consistente. Charge PNG referenciada no post de
+facilitação; o SVG em `assets/images` é só fonte, não referenciado (intencional). Backlog: só o
+post "Como estruturar um backlog" pendente (Em rascunho).
+
 ## 2026-11-12 — Links para a ACK Consultoria (backlinking)
 
 Card "Consultoria para Empresas" em Atuação, item no Contato, link no rodapé de todas as páginas
