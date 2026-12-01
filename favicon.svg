@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0a1628"/>
+  <!-- quadro kanban: backlog, em andamento, entregue -->
+  <g fill="#c9a84c">
+    <rect x="10" y="12" width="12" height="11" rx="2.5" opacity=".45"/>
+    <rect x="10" y="26" width="12" height="11" rx="2.5" opacity=".45"/>
+    <rect x="10" y="40" width="12" height="11" rx="2.5" opacity=".45"/>
+    <rect x="26" y="12" width="12" height="11" rx="2.5" opacity=".75"/>
+    <rect x="26" y="26" width="12" height="11" rx="2.5" opacity=".75"/>
+    <rect x="42" y="12" width="12" height="11" rx="2.5"/>
+  </g>
+</svg>
