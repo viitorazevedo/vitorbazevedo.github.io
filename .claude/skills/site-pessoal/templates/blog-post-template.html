@@ -126,8 +126,13 @@
     .article-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 2.25rem; }
     .pill { font-size: 0.7rem; font-weight: 500; background: var(--light); color: var(--blue); padding: 0.25rem 0.65rem; border-radius: 99px; border: 1px solid rgba(26,58,107,0.12); }
     .article-excerpt { font-size: 1.05rem; line-height: 1.8; color: #4a5568; border-left: 3px solid var(--accent); padding-left: 1.25rem; margin-bottom: 2.5rem; }
+    .post-figure { margin: 0 0 2.5rem; }
+    .post-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid rgba(0,0,0,0.07); }
+    .post-figure figcaption { font-size: 0.8rem; color: var(--muted); margin-top: 0.6rem; font-style: italic; }
     .article-body h2 { font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 600; color: var(--navy); margin: 2.5rem 0 1rem; }
     .article-body p { font-size: 1rem; line-height: 1.85; color: #374151; margin-bottom: 1.25rem; }
+    .article-body a { color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
+    .article-body a:hover { color: var(--accent); }
     .article-body strong { color: var(--navy); font-weight: 600; }
 
     .author-box { margin-top: 3rem; padding: 1.75rem; background: var(--white); border-radius: var(--radius); border: 1px solid rgba(0,0,0,0.07); }
@@ -199,6 +204,13 @@
   </div>
 
   <p class="article-excerpt">{{EXCERPT}}</p>
+
+  <!-- OPCIONAL: charge/imagem logo após a introdução. Remover se o post não tiver imagem.
+  <figure class="post-figure">
+    <img src="../assets/images/{{IMAGE_FILE}}" width="800" height="620" loading="lazy" alt="{{IMAGE_ALT}}">
+    <figcaption>{{IMAGE_CAPTION}}</figcaption>
+  </figure>
+  -->
 
   <div class="article-body">
     {{BODY_HTML}}

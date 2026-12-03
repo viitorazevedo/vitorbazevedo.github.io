@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" width="800" height="620" role="img" aria-label="Charge: três pessoas com IA terminam a solução em 10 dias, mas a cancela da integração com outros times segura o resto do prazo.">
+<rect width="800" height="620" fill="#F7F4EC"/>
+<text x="400" y="42" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="bold" fill="#1E2A32">Três pessoas, uma IA e vários canais</text>
+<line x1="20" y1="424" x2="780" y2="424" stroke="#1E2A32" stroke-width="4" stroke-linecap="round"/>
+<path d="M54 420 L54 306 Q54 276 90 276 Q126 276 126 306 L126 420 Z" fill="#2F5D57" stroke="#1E2A32" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="90" cy="250" r="27" fill="#E0B08A" stroke="#1E2A32" stroke-width="4"/>
+<circle cx="81" cy="246" r="3.2" fill="#1E2A32"/><circle cx="99" cy="246" r="3.2" fill="#1E2A32"/>
+<path d="M80 259 Q90 269 100 259" fill="none" stroke="#1E2A32" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M134 420 L134 300 Q134 270 170 270 Q206 270 206 300 L206 420 Z" fill="#B9862F" stroke="#1E2A32" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="170" cy="244" r="27" fill="#A9714B" stroke="#1E2A32" stroke-width="4"/>
+<circle cx="161" cy="240" r="3.2" fill="#1E2A32"/><circle cx="179" cy="240" r="3.2" fill="#1E2A32"/>
+<path d="M160 253 Q170 263 180 253" fill="none" stroke="#1E2A32" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M279 420 L279 306 Q279 276 315 276 Q351 276 351 306 L351 420 Z" fill="#5B6670" stroke="#1E2A32" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="315" cy="250" r="27" fill="#F1CBA6" stroke="#1E2A32" stroke-width="4"/>
+<circle cx="306" cy="246" r="3.2" fill="#1E2A32"/><circle cx="324" cy="246" r="3.2" fill="#1E2A32"/>
+<path d="M305 259 Q315 269 325 259" fill="none" stroke="#1E2A32" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="40" y="330" width="340" height="16" rx="4" fill="#fff" stroke="#1E2A32" stroke-width="4"/>
+<line x1="60" y1="346" x2="60" y2="424" stroke="#1E2A32" stroke-width="5"/><line x1="372" y1="346" x2="372" y2="424" stroke="#1E2A32" stroke-width="5"/>
+<rect x="205" y="284" width="80" height="46" rx="4" fill="#1E2A32"/>
+<path d="M245 292 L249 303 L260 307 L249 311 L245 322 L241 311 L230 307 L241 303 Z" fill="#B9862F"/>
+<path d="M64 78 H286 Q300 78 300 92 V128 Q300 142 286 142 H90 L170 214 L70 142 H64 Q50 142 50 128 V92 Q50 78 64 78 Z" fill="#fff" stroke="#1E2A32" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="175.0" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#1E2A32">Pronto em 10 dias!</text>
+<rect x="452" y="230" width="16" height="194" fill="#5B6670" stroke="#1E2A32" stroke-width="4"/>
+<rect x="468" y="292" width="120" height="16" fill="#fff" stroke="#1E2A32" stroke-width="4"/>
+<polygon points="476,292 488,292 478,308 466,308" fill="#B9862F" opacity=".0"/>
+<polygon points="496,292 508,292 498,308 486,308" fill="#B9862F" opacity=".0"/>
+<polygon points="516,292 528,292 518,308 506,308" fill="#B9862F" opacity=".0"/>
+<polygon points="536,292 548,292 538,308 526,308" fill="#B9862F" opacity=".0"/>
+<polygon points="556,292 568,292 558,308 546,308" fill="#B9862F" opacity=".0"/>
+<polygon points="576,292 588,292 578,308 566,308" fill="#B9862F" opacity=".0"/>
+<polygon points="472,294 483,294 475,306 464,306" fill="#B9862F"/>
+<polygon points="494,294 505,294 497,306 486,306" fill="#B9862F"/>
+<polygon points="516,294 527,294 519,306 508,306" fill="#B9862F"/>
+<polygon points="538,294 549,294 541,306 530,306" fill="#B9862F"/>
+<polygon points="560,294 571,294 563,306 552,306" fill="#B9862F"/>
+<rect x="410" y="196" width="130" height="38" rx="6" fill="#2F5D57" stroke="#1E2A32" stroke-width="4"/>
+<text x="475" y="222" text-anchor="middle" font-family="Georgia,serif" font-size="19" font-weight="bold" fill="#fff">Integração</text>
+<path d="M594 420 L594 318 Q594 288 630 288 Q666 288 666 318 L666 420 Z" fill="#6E7B86" stroke="#1E2A32" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="630" cy="262" r="27" fill="#8A5A3C" stroke="#1E2A32" stroke-width="4"/>
+<circle cx="621" cy="258" r="3.2" fill="#1E2A32"/><circle cx="639" cy="258" r="3.2" fill="#1E2A32"/>
+<path d="M621 275 L639 275" stroke="#1E2A32" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="608" y="310" width="44" height="34" rx="3" fill="#fff" stroke="#1E2A32" stroke-width="3" transform="rotate(-5 630 327)"/>
+<text x="630" y="333" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#1E2A32" transform="rotate(-5 630 327)">ok?</text>
+<path d="M669 420 L669 314 Q669 284 705 284 Q741 284 741 314 L741 420 Z" fill="#B9862F" stroke="#1E2A32" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="705" cy="258" r="27" fill="#E8C09A" stroke="#1E2A32" stroke-width="4"/>
+<circle cx="696" cy="254" r="3.2" fill="#1E2A32"/><circle cx="714" cy="254" r="3.2" fill="#1E2A32"/>
+<path d="M696 271 L714 271" stroke="#1E2A32" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="683" y="306" width="44" height="34" rx="3" fill="#fff" stroke="#1E2A32" stroke-width="3" transform="rotate(-5 705 323)"/>
+<text x="705" y="329" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#1E2A32" transform="rotate(-5 705 323)">ok?</text>
+<path d="M534 78 H768 Q782 78 782 92 V156 Q782 170 768 170 H560 L630 236 L540 170 H534 Q520 170 520 156 V92 Q520 78 534 78 Z" fill="#fff" stroke="#1E2A32" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="651.0" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#1E2A32">Falta alinhar com</text>
+<text x="651.0" y="140" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#1E2A32">os outros times.</text>
+<rect x="40" y="466" width="240" height="34" rx="6" fill="#B9862F" stroke="#1E2A32" stroke-width="4"/>
+<text x="160" y="489" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#1E2A32">construir · ~10 dias</text>
+<rect x="280" y="466" width="480" height="34" rx="6" fill="#2F5D57" stroke="#1E2A32" stroke-width="4"/>
+<text x="520" y="489" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#fff">integrar com outros times · ~20 dias</text>
+<text x="400" y="560" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="22" fill="#1E2A32">A IA encurtou o construir. O alinhar continua custando.</text>
+<text x="400" y="592" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#5B6670">Canais entre pessoas: n(n−1)/2 · 3 → 3 · 5 → 10 · 10 → 45</text>
+</svg>

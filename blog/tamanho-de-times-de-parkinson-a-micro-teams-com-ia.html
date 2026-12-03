@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tamanho de times: de Parkinson aos micro teams com IA | Vitor Azevedo</title>
+  <meta name="description" content="Tamanho de times: o que é conta (Lei de Brooks), o que é heurística (Scrum, duas pizzas) e o que ainda é aposta, como os micro teams com IA.">
+  <meta name="keywords" content="tamanho de times, lei de Brooks, canais de comunicação, two-pizza team, micro teams com IA, Guia do Scrum">
+  <meta name="author" content="Vitor Azevedo">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://vitorbazevedo.com/blog/tamanho-de-times-de-parkinson-a-micro-teams-com-ia.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Tamanho de times: de Parkinson aos micro teams com IA">
+  <meta property="og:description" content="Tamanho de times: o que é conta (Lei de Brooks), o que é heurística (Scrum, duas pizzas) e o que ainda é aposta, como os micro teams com IA.">
+  <meta property="og:url" content="https://vitorbazevedo.com/blog/tamanho-de-times-de-parkinson-a-micro-teams-com-ia.html">
+  <meta property="og:site_name" content="Vitor Azevedo">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="article:published_time" content="2026-12-03">
+  <meta property="article:author" content="Vitor Azevedo">
+  <meta property="article:section" content="Agilidade">
+  <meta property="article:tag" content="times">
+  <meta property="article:tag" content="Scrum">
+  <meta property="article:tag" content="Lei de Brooks">
+  <meta property="article:tag" content="IA generativa">
+  <meta property="article:tag" content="micro teams">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Tamanho de times: de Parkinson aos micro teams com IA">
+  <meta name="twitter:description" content="Tamanho de times: o que é conta (Lei de Brooks), o que é heurística (Scrum, duas pizzas) e o que ainda é aposta, como os micro teams com IA.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Tamanho de times: o que é conta, o que é heurística e o que ainda é aposta",
+    "description": "Tamanho de times: o que é conta (Lei de Brooks), o que é heurística (Scrum, duas pizzas) e o que ainda é aposta, como os micro teams com IA.",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "inLanguage": "pt-BR",
+    "url": "https://vitorbazevedo.com/blog/tamanho-de-times-de-parkinson-a-micro-teams-com-ia.html",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://vitorbazevedo.com/blog/tamanho-de-times-de-parkinson-a-micro-teams-com-ia.html"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Vitor Azevedo",
+      "jobTitle": "Product Manager",
+      "url": "https://www.linkedin.com/in/vitor-benedito-azevedo-pm-ai/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Vitor Azevedo"
+    },
+    "keywords": ["times", "Scrum", "Lei de Brooks", "IA generativa", "micro teams"],
+    "articleSection": "Agilidade"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://vitorbazevedo.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vitorbazevedo.com/blog.html" },
+      { "@type": "ListItem", "position": 3, "name": "Tamanho de times: o que é conta, o que é heurística e o que ainda é aposta", "item": "https://vitorbazevedo.com/blog/tamanho-de-times-de-parkinson-a-micro-teams-com-ia.html" }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy:   #0a1628;
+      --navy2:  #112040;
+      --blue:   #1a3a6b;
+      --accent: #c9a84c;
+      --accent2:#e8c97a;
+      --light:  #f5f3ef;
+      --muted:  #8a96a8;
+      --white:  #ffffff;
+      --radius: 4px;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--light); color: var(--navy); overflow-x: hidden; }
+
+    /* NAV */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1.2rem 5vw;
+      background: rgba(10,22,40,0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(201,168,76,0.15);
+    }
+    .nav-logo { font-family: 'Playfair Display', serif; font-size: 1.25rem; color: var(--white); letter-spacing: 0.02em; text-decoration: none; }
+    .nav-logo span { color: var(--accent); }
+    .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+    .nav-links a { font-size: 0.8rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.65); text-decoration: none; transition: color 0.2s; }
+    .nav-links a:hover, .nav-links a.active { color: var(--accent); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--white); }
+
+    /* POST HERO */
+    .post-hero { background: var(--navy); padding: 8rem 5vw 3rem; position: relative; overflow: hidden; }
+    .post-hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 60% 80% at 80% 50%, rgba(26,58,107,0.5) 0%, transparent 70%);
+    }
+    .post-hero-grid {
+      position: absolute; inset: 0; opacity: 0.04;
+      background-image: linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    .post-hero-inner { position: relative; z-index: 2; max-width: 760px; margin: 0 auto; }
+    .back-link { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.6); text-decoration: none; margin-bottom: 1.5rem; transition: color 0.2s; }
+    .back-link:hover { color: var(--accent); }
+    .post-category-tag { display: inline-block; font-size: 0.7rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); border: 1px solid rgba(201,168,76,0.4); padding: 0.35rem 0.9rem; border-radius: 2px; margin-bottom: 1.2rem; }
+    .post-hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(1.7rem, 3.2vw, 2.5rem); font-weight: 700; color: var(--white); line-height: 1.25; margin-bottom: 1.25rem; }
+    .post-meta-row { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; font-size: 0.8rem; color: rgba(255,255,255,0.55); }
+    .post-meta-row .dot { opacity: 0.5; }
+
+    /* ARTICLE */
+    .article-wrap { max-width: 760px; margin: 0 auto; padding: 3.5rem 5vw 4rem; }
+    .article-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 2.25rem; }
+    .pill { font-size: 0.7rem; font-weight: 500; background: var(--light); color: var(--blue); padding: 0.25rem 0.65rem; border-radius: 99px; border: 1px solid rgba(26,58,107,0.12); }
+    .article-excerpt { font-size: 1.05rem; line-height: 1.8; color: #4a5568; border-left: 3px solid var(--accent); padding-left: 1.25rem; margin-bottom: 2.5rem; }
+    .post-figure { margin: 0 0 2.5rem; }
+    .post-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid rgba(0,0,0,0.07); }
+    .post-figure figcaption { font-size: 0.8rem; color: var(--muted); margin-top: 0.6rem; font-style: italic; }
+    .article-body h2 { font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 600; color: var(--navy); margin: 2.5rem 0 1rem; }
+    .article-body p { font-size: 1rem; line-height: 1.85; color: #374151; margin-bottom: 1.25rem; }
+    .article-body a { color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
+    .article-body a:hover { color: var(--accent); }
+    .article-body strong { color: var(--navy); font-weight: 600; }
+
+    .author-box { margin-top: 3rem; padding: 1.75rem; background: var(--white); border-radius: var(--radius); border: 1px solid rgba(0,0,0,0.07); }
+    .author-box .author-name { font-family: 'Playfair Display', serif; font-weight: 600; color: var(--navy); font-size: 1.05rem; }
+    .author-box .author-role { font-size: 0.8rem; color: var(--muted); margin: 0.2rem 0 0.75rem; }
+    .author-box p { font-size: 0.9rem; line-height: 1.7; color: #4a5568; margin-bottom: 0.75rem; }
+    .author-box a { color: var(--blue); font-weight: 500; text-decoration: none; }
+    .author-box a:hover { color: var(--accent); }
+
+    .post-cta { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(0,0,0,0.08); }
+    .post-cta a { font-size: 0.8rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blue); text-decoration: none; }
+    .post-cta a:hover { color: var(--accent); }
+
+    /* FOOTER */
+    footer { background: var(--navy); padding: 2rem 5vw; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; border-top: 1px solid rgba(201,168,76,0.15); }
+    .footer-logo { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--white); }
+    .footer-logo span { color: var(--accent); }
+    footer p { font-size: 0.75rem; color: var(--muted); }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { color: var(--accent2); }
+
+    /* RESPONSIVE */
+    @media (max-width: 640px) {
+      .nav-links { display: none; flex-direction: column; gap: 1.5rem; position: absolute; top: 100%; left: 0; right: 0; background: var(--navy); padding: 2rem 5vw; }
+      .nav-links.open { display: flex; }
+      .hamburger { display: flex; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="../index.html" class="nav-logo">Vitor<span>.</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="../index.html#about">Sobre</a></li>
+    <li><a href="../index.html#services">Atuação</a></li>
+    <li><a href="../index.html#certs">Certificados</a></li>
+    <li><a href="../projetos.html">Projetos</a></li>
+    <li><a href="../blog.html" class="active">Blog</a></li>
+    <li><a href="../index.html#contact">Contato</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- POST HERO -->
+<div class="post-hero">
+  <div class="post-hero-grid"></div>
+  <div class="post-hero-inner">
+    <a href="../blog.html" class="back-link">&#8592; Voltar ao blog</a>
+    <span class="post-category-tag">Agilidade</span>
+    <h1>Tamanho de times: o que é conta, o que é heurística e o que ainda é aposta</h1>
+    <div class="post-meta-row">
+      <span>Vitor Azevedo</span>
+      <span class="dot">&middot;</span>
+      <time datetime="2026-12-03">3 Dez 2026</time>
+      <span class="dot">&middot;</span>
+      <span>7 min de leitura</span>
+    </div>
+  </div>
+</div>
+
+<!-- ARTICLE -->
+<article class="article-wrap">
+  <div class="article-tags">
+    <span class="pill">times</span>
+    <span class="pill">Scrum</span>
+    <span class="pill">Lei de Brooks</span>
+    <span class="pill">IA generativa</span>
+    <span class="pill">micro teams</span>
+  </div>
+
+  <p class="article-excerpt">Quantas pessoas cabem em um time? Parte da resposta é matemática, parte é heurística de mercado e parte, a mais recente, ainda é aposta. Vale separar as três.</p>
+
+  <div class="article-body">
+    <p>Em quase todo time de produto que acompanhei, a pergunta apareceu cedo: precisamos de mais gente? A resposta costuma vir como opinião. Vale olhar o que de fato sustenta cada opinião, porque a discussão sobre tamanho de time mistura três coisas de naturezas diferentes.</p>
+
+    <figure class="post-figure">
+      <img src="../assets/images/charge-tamanho-de-times.png" width="800" height="620" loading="lazy" alt="Charge: três pessoas com um notebook de IA anunciam que terminaram em 10 dias, mas uma cancela com a placa Integração segura o trabalho enquanto outras pessoas aguardam alinhamento. Uma barra mostra 10 dias para construir e 20 para integrar.">
+      <figcaption>Construir ficou rápido. Alinhar com outros times continua custando.</figcaption>
+    </figure>
+
+    <h2>Linha do tempo do tamanho de times</h2>
+
+    <p>Em 1955, C. Northcote Parkinson publicou na The Economist o ensaio que deu origem à Lei de Parkinson, reunido depois em livro, em 1957 nos Estados Unidos e em 1958 no Reino Unido. Segundo os resumos e estudos que consultei (listados em Fontes), ao analisar comitês e gabinetes ele propôs um "coeficiente de ineficiência" que depende do número de membros e apontou que, perto de 20 pessoas, o grupo deixa de decidir bem e o poder acaba migrando para um núcleo menor.</p>
+
+    <p>Em 1975, Fred Brooks, em O Mítico Homem-Mês, mostrou o custo de comunicação de times maiores. Em 1995, Ken Schwaber e Jeff Sutherland apresentaram o Scrum na conferência OOPSLA. O tamanho recomendado mudou com o tempo no Guia do Scrum. A edição de 2017 dizia que menos de três pessoas no time de desenvolvimento reduz a interação e que mais de nove exige coordenação demais. A de 2020 diz que o Scrum Team tem, em geral, 10 pessoas ou menos, e que times grandes demais devem considerar se reorganizar em vários times coesos.</p>
+
+    <p>A Amazon ficou conhecida pela regra das duas pizzas, que a própria AWS descreve assim: nenhum time deve ser grande a ponto de precisar de mais de duas pizzas, algo como menos de 10 pessoas. Os relatos sobre a origem citam 2002 ou 2003, mas nenhuma fonte primária data a regra. Agora, a hipótese da vez: micro teams de 2 a 3 pessoas apoiadas por IA.</p>
+
+    <h2>A parte que é conta</h2>
+
+    <p>Brooks deu a única peça dessa história que dá para verificar com caneta e papel. Em um time de n pessoas, o número de canais de comunicação possíveis é n(n−1)/2. Com 3 pessoas, são 3 canais. Com 5, são 10. Com 10, são 45.</p>
+
+    <p>Pessoas crescem de forma linear. Canais crescem rápido. Cada canal novo é mais um ponto onde contexto se perde, uma decisão fica sem dono ou um alinhamento vira ruído. Na minha área, segurança digital, a lógica é familiar: em qualquer fluxo de verificação, cada etapa adicionada é mais um ponto que precisa ser monitorado. Não é opinião, é combinatória.</p>
+
+    <p>Um cuidado: a conta mostra o custo potencial de comunicação, não diz qual é o tamanho ideal. Nem todo canal é usado, e times com papéis claros não conversam todos com todos.</p>
+
+    <h2>A parte que é heurística</h2>
+
+    <p>As faixas do Scrum e as duas pizzas são regras práticas. Nasceram de experiência e funcionam como ponto de partida razoável, mas ninguém as derivou de uma conta. Tanto que o próprio Guia do Scrum mudou a faixa ao longo das edições. Quando alguém usa "o Guia diz" para encerrar uma discussão, vale perguntar de onde veio o número. Tenho aprendido a tratar essas regras como hipótese a testar no contexto, não como lei.</p>
+
+    <p>Uma ressalva importante: isso não é Team Topologies. Aquele trabalho trata de tipos de time e de formas de interação entre eles, não de quantas pessoas cada time deve ter. São conversas vizinhas, mas diferentes.</p>
+
+    <h2>A parte que é aposta</h2>
+
+    <p>Aqui entra a hipótese dos micro teams. A ideia é que a IA generativa absorva parte do trabalho que antes exigia mais pessoas, e que 2 ou 3 pessoas consigam entregar o que antes pedia um squad inteiro.</p>
+
+    <p>Eu trabalho com agentes de IA generativa diariamente. Em 2026, um time de 3 pessoas, diretamente envolvido na construção da solução, entregou em produção em 30 dias uma migração crítica de serviços de segurança. Discovery e delivery levaram cerca de 10 dias. O restante do prazo foi apoio à integração com times externos. E colhemos resultados desde as primeiras horas em produção, com monitoramento e leitura contínua de dados pelo time.</p>
+
+    <p>Esse caso mostra duas coisas, e nenhuma delas prova a hipótese. A primeira é que um time pequeno, com IA, descobriu e construiu algo crítico em cerca de 10 dias. Isso é compatível com a aposta. A segunda é que o maior pedaço do prazo, cerca de dois terços, foi coordenação com outros times. Isso é a conta de Brooks aparecendo na prática: o time era pequeno, mas o trabalho não era isolado, e o gargalo foi comunicação entre times, não produção.</p>
+
+    <p>Por isso, uma experiência pessoal não é evidência de que times inteiros funcionam assim. É um caso, com 3 pessoas, um tipo de problema e um contexto específicos, e sem grupo de comparação. Prefiro não fingir que tenho mais do que isso. Também vale lembrar que a IA reduz o custo de produzir, mas não elimina a necessidade de alguém validar o que foi produzido. Isso continua sendo trabalho humano.</p>
+
+    <h2>Que evidência tiraria os micro teams do campo da aposta?</h2>
+
+    <p>A conta de Brooks nos diz que menos canais custam menos, e o meu caso sugere que o custo de coordenar com outros times não some com a IA. Nenhum dos dois diz se 3 pessoas com IA cobrem tudo o que um produto exige: descoberta, tecnologia, segurança, operação. Que evidência nós, que trabalhamos com produtos digitais, aceitaríamos para tirar essa hipótese do campo da aposta?</p>
+
+    <h2>Fontes</h2>
+
+    <p><strong>Parkinson.</strong> C. N. Parkinson, "Parkinson's Law", The Economist, 19 de novembro de 1955, reunido nos livros Parkinson's Law and Other Studies in Administration (Houghton Mifflin, 1957) e Parkinson's Law: The Pursuit of Progress (John Murray, 1958). Resumo e referências: <a href="https://en.wikipedia.org/wiki/Parkinson%27s_law" target="_blank" rel="noopener">Wikipedia, Parkinson's law</a>. Teste empírico do coeficiente de ineficiência: Klimek, Hanel e Thurner, <a href="https://arxiv.org/abs/0804.2202" target="_blank" rel="noopener">To how many politicians should government be left?</a>, Physica A, 2008.</p>
+
+    <p><strong>Brooks.</strong> Frederick P. Brooks Jr., The Mythical Man-Month (Addison-Wesley, 1975). Resumo: <a href="https://en.wikipedia.org/wiki/The_Mythical_Man-Month" target="_blank" rel="noopener">Wikipedia, The Mythical Man-Month</a>.</p>
+
+    <p><strong>Scrum.</strong> <a href="https://scrumguides.org/scrum-guide.html" target="_blank" rel="noopener">Scrum Guide 2020</a> e <a href="https://scrumguides.org/scrum-guide-2017.html" target="_blank" rel="noopener">Scrum Guide 2017</a>. A apresentação de 1995 na OOPSLA consta em <a href="https://en.wikipedia.org/wiki/Scrum_(software_development" target="_blank" rel="noopener">Wikipedia, Scrum</a>).</p>
+
+    <p><strong>Duas pizzas.</strong> AWS Executive Insights, <a href="https://aws.amazon.com/executive-insights/content/amazon-two-pizza-team/" target="_blank" rel="noopener">Powering Innovation and Speed with Amazon's Two-Pizza Teams</a>.</p>
+  </div>
+
+  <div class="author-box">
+    <div class="author-name">Vitor Azevedo</div>
+    <div class="author-role">Product Manager &middot; São José dos Campos, SP</div>
+    <p>Product Manager com mais de 8 anos de experiência em gestão de produto, agilidade e, mais recentemente, orquestração de agentes de IA generativa no ciclo de desenvolvimento de produtos digitais.</p>
+    <a href="https://www.linkedin.com/in/vitor-benedito-azevedo-pm-ai/" target="_blank" rel="noopener">Conectar no LinkedIn &#8594;</a> &nbsp;&middot;&nbsp; <a href="https://ackconsultoria.com/" target="_blank" rel="noopener">Conheça a ACK Consultoria &#8594;</a>
+  </div>
+
+  <div class="post-cta">
+    <a href="../blog.html">&#8592; Ver todos os posts do blog</a>
+  </div>
+</article>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Vitor<span>.</span>Azevedo</div>
+  <p>&#169; 2026 &middot; Product Manager &middot; São José dos Campos, SP &middot; <a href="https://ackconsultoria.com/" target="_blank" rel="noopener">ACK Consultoria</a></p>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('open');
+  }
+</script>
+</body>
+</html>

@@ -40,6 +40,14 @@ Mais parágrafos...
   (`gestao`/`agilidade`/`carreira`/`ia`) sempre que o tema se encaixar em algum deles. Só crie
   uma categoria nova se o tema realmente não couber em nenhuma — isso implica adicionar um botão
   de filtro novo em `blog.html` (o `publisher` cuida disso).
-- O corpo usa só `##` (H2), parágrafos e `**negrito**` — nada de H1, H3, listas, imagens ou tabelas;
-  o design do site não tem estilo definido para esses elementos dentro do artigo.
+- O corpo usa só `##` (H2), parágrafos, `**negrito**` e links `[texto](url)` — nada de H1, H3,
+  listas ou tabelas; o design do site não tem estilo definido para esses elementos dentro do
+  artigo. O `publisher` converte links para `<a href="..." target="_blank" rel="noopener">`
+  (o template já tem CSS para `.article-body a`).
+- Posts que citam fontes externas podem terminar com uma seção `## Fontes`, com um parágrafo por
+  fonte e o rótulo em `**negrito**` (ex: `**Brooks.** Autor, Obra (editora, ano). [Resumo](url).`).
+- Imagens não entram no corpo do rascunho. Se o post tiver charge/imagem, o autor informa o
+  arquivo (em `assets/images/`), o alt e a legenda ao `publisher`, que insere um
+  `<figure class="post-figure">` logo após a introdução do post (antes do primeiro H2), seguindo o
+  bloco opcional do template.
 - `slug` é derivado do `title`: kebab-case, sem acentos, sem stopwords desnecessárias.

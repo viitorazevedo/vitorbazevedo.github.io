@@ -9,6 +9,17 @@ Formato de cada entrada: `## YYYY-MM-DD — título curto`, seguido de 1-3 linha
 
 ---
 
+## 2026-12-03 — Publicação: Tamanho de times: de Parkinson aos micro teams com IA
+
+Post publicado em `blog/tamanho-de-times-de-parkinson-a-micro-teams-com-ia.html` (categoria
+Agilidade, 7 min). Pipeline: `writer` manual a partir de outline do autor, depois `editor` e
+`seo-optimizer`; o autor aprovou o texto final. Decisão do autor: a Lei de Parkinson é atribuída a
+fontes secundárias (Wikipedia e estudo empírico de Klimek et al.), citadas na seção "Fontes".
+Inclui a charge `assets/images/charge-tamanho-de-times.png` (figure após a introdução, com alt e
+legenda; sem og:image, como no post de facilitação). Template e `draft-format.md` atualizados para
+aceitar links no corpo, seção "Fontes" e figure opcional (CSS `.post-figure` e `.article-body a`).
+`blog.html` (card, contador 3, JSON-LD) e `sitemap.xml` atualizados; rascunho removido.
+
 ## 2026-11-16 — Auditoria de consistência (nada a corrigir)
 
 Nav, sitemap (5 URLs), cards vs `blog/*.html` (2/2), contador (`2`), rodapé (2026 em todas as
